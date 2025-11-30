@@ -1,11 +1,33 @@
+import Header from './components/Header';
+
 import productData from './data/full-products';
 
 function App() {
   return (
     <div className="App">
-      <h1>Hello There.</h1>
+      <Header />
     </div>
   );
 }
+// App.jsx
 
+// ...
+
+function App() {
+  return (
+    <div className="App">
+      <Header />
+      <CardList />
+    </div>
+  );
+}
+// App.jsx
+function App() {
+  return (
+    <div className="App">
+      <Header />
+      <CardList data={productData} />
+    </div>
+  );
+}
 export default App;
